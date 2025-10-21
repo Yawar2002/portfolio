@@ -1,9 +1,9 @@
 {
   "private": true,
-  "name": "eazypau-porfolio",
+  "name": "abu-bakar-porfolio",
   "author": {
-    "name": "Po Yi Zhi",
-    "url": "https://eazypau.com/"
+    "name": "Abu Bakar",
+    "url": "https://abu-bakar.com/"
   },
   "scripts": {
     "dev": "nuxi dev",
@@ -26,6 +26,8 @@
   "dependencies": {
     "@headlessui/vue": "^1.7.16",
     "@heroicons/vue": "^2.0.18",
-    "gsap": "^3.12.2"
-  }
+    "gsap": "^3.12.2",
+    "three": "^0.180.0"
+  },
+  "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e"
 }
